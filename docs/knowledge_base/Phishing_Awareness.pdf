@@ -1,0 +1,168 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 3037 >>
+stream
+BT
+/F1 11 Tf
+54 738 Td
+14 TL
+/F1 16 Tf
+(Phishing Awareness) Tj
+T*
+/F1 9 Tf
+(Original educational sample content for the PhishShield workshop) Tj
+T*
+() Tj
+T*
+(Purpose) Tj
+T*
+(This document explains common warning signs in unexpected messages. It is general) Tj
+T*
+(learning material written for a student workshop. It is not an official standard, a live) Tj
+T*
+(threat report, or a guarantee that any message is safe or malicious.) Tj
+T*
+() Tj
+T*
+(What phishing means) Tj
+T*
+(Phishing is a deceptive attempt to get someone to reveal information, send money, open) Tj
+T*
+(an unsafe attachment, or visit a harmful destination. A message may pretend to come from) Tj
+T*
+(an organization or person the recipient recognizes. The display name, logo, or writing) Tj
+T*
+(style alone does not prove who sent it.) Tj
+T*
+() Tj
+T*
+(Unexpected urgency) Tj
+T*
+(A message may pressure the reader to act immediately, such as claiming an account will) Tj
+T*
+(close today or a delivery will be cancelled. Urgency can discourage careful checking.) Tj
+T*
+(Pause and verify the request independently before acting.) Tj
+T*
+() Tj
+T*
+(Prize and reward claims) Tj
+T*
+(An unexpected prize, refund, job offer, or reward that requires a fee or sensitive) Tj
+T*
+(information deserves caution. A promise that sounds unusually generous is not proof of) Tj
+T*
+(fraud by itself, but it is a reason to check the claim through a trusted channel.) Tj
+T*
+() Tj
+T*
+(Requests for secrets or payment) Tj
+T*
+(Treat unexpected requests for passwords, one-time codes, payment details, gift cards, or) Tj
+T*
+(remote access as warning signs. Do not send these details in reply. Legitimate support) Tj
+T*
+(staff should not need you to disclose a one-time sign-in code to prove your identity.) Tj
+T*
+() Tj
+T*
+(Link and sender clues) Tj
+T*
+(A sender address or link text that differs from the organization name may be suspicious.) Tj
+T*
+(A familiar display name can be misleading. PhishShield reviews submitted link text only;) Tj
+T*
+(it does not open or verify a destination. Do not click a suspicious link just to inspect) Tj
+T*
+(it.) Tj
+T*
+() Tj
+T*
+(Unexpected attachments) Tj
+T*
+(An unexpected attachment or request to enable active content can be risky. Confirm with) Tj
+T*
+(the sender using a contact method you already trust before opening an unexpected file.) Tj
+T*
+(Do not use contact details supplied only in the suspicious message.) Tj
+T*
+() Tj
+T*
+(Safe verification) Tj
+T*
+(Use a known official app, saved bookmark, or contact detail obtained independently to) Tj
+T*
+(check a claim. Do not follow the message link or phone number for verification. If the) Tj
+T*
+(request concerns school or work, use the normal help desk or reporting channel.) Tj
+T*
+() Tj
+T*
+(If you already interacted) Tj
+T*
+(If you shared a password, change it using the official site or app and contact the) Tj
+T*
+(relevant support team. If you disclosed a one-time code or payment detail, contact the) Tj
+T*
+(account provider or financial institution promptly through a trusted channel. Follow) Tj
+T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 388 >>
+stream
+BT
+/F1 11 Tf
+54 738 Td
+14 TL
+/F1 16 Tf
+(your institution's incident-reporting guidance.) Tj
+T*
+/F1 9 Tf
+() Tj
+T*
+(Remember) Tj
+T*
+(Warning signs are clues, not a verdict. A low-risk-looking message can still be) Tj
+T*
+(deceptive, and a message with an unusual feature may be legitimate. Pause, avoid sharing) Tj
+T*
+(secrets, and verify important requests independently.) Tj
+T*
+() Tj
+T*
+ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000000350 00000 n 
+0000003439 00000 n 
+0000003565 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+4004
+%%EOF

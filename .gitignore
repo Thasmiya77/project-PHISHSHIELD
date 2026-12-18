@@ -1,0 +1,19 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local databases and generated Python files
+*.db
+*.sqlite
+*.sqlite3
+*.db-*
+*.sqlite-*
+*.sqlite3-*
+__pycache__/
+*.py[cod]
+
+# Local Python environment
+.venv/
+venv/

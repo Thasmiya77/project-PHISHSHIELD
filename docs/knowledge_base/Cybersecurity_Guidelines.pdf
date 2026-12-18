@@ -1,0 +1,172 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 2878 >>
+stream
+BT
+/F1 11 Tf
+54 738 Td
+14 TL
+/F1 16 Tf
+(Cybersecurity Guidelines) Tj
+T*
+/F1 9 Tf
+(Original general online-safety examples for the PhishShield workshop) Tj
+T*
+() Tj
+T*
+(Purpose and limits) Tj
+T*
+(These are general educational suggestions for safer everyday computing. They are) Tj
+T*
+(original sample content and are not an official policy or a substitute for advice from) Tj
+T*
+(your institution, service provider, or security professional.) Tj
+T*
+() Tj
+T*
+(Use unique passwords) Tj
+T*
+(Use a different, strong password for each important account. A reputable password) Tj
+T*
+(manager can help create and store unique passwords. Never share a password in response) Tj
+T*
+(to an unexpected message, form, or phone call.) Tj
+T*
+() Tj
+T*
+(Use multi-factor authentication) Tj
+T*
+(Where available, enable multi-factor authentication using a method supported by the) Tj
+T*
+(account provider. Never share a one-time code or approve an unexpected sign-in request.) Tj
+T*
+(If a prompt appears when you are not signing in, deny it and review the account through) Tj
+T*
+(its official app or site.) Tj
+T*
+() Tj
+T*
+(Keep devices and software updated) Tj
+T*
+(Apply operating-system, browser, and application updates from their built-in update) Tj
+T*
+(features or official vendor channels. Updates can include important fixes. Avoid update) Tj
+T*
+(links delivered in unsolicited messages; navigate to the normal settings or official) Tj
+T*
+(source instead.) Tj
+T*
+() Tj
+T*
+(Check before sharing information) Tj
+T*
+(Before entering personal or payment information, confirm that you reached the intended) Tj
+T*
+(service through a known route. Check the context of the request and whether the) Tj
+T*
+(information is necessary. A padlock or a polished page does not establish that a request) Tj
+T*
+(is legitimate.) Tj
+T*
+() Tj
+T*
+(Use trusted networks thoughtfully) Tj
+T*
+(Be careful with sensitive activity on shared or unfamiliar devices and networks. Sign) Tj
+T*
+(out when finished on a shared device, do not save credentials on it, and lock your own) Tj
+T*
+(screen when away. Follow the network and device rules set by your school or employer.) Tj
+T*
+() Tj
+T*
+(Handle files carefully) Tj
+T*
+(Open files only when you expected them and can verify their source. Keep security) Tj
+T*
+(features enabled and do not bypass warnings just because a message says a file is) Tj
+T*
+(urgent. Ask the sender through a separate trusted channel when an attachment is) Tj
+T*
+(unexpected.) Tj
+T*
+() Tj
+T*
+(Back up important work) Tj
+T*
+(Keep appropriate backups of important personal or school work using a trusted storage) Tj
+T*
+(method. Know how to restore a copy. Do not connect or expose backup storage) Tj
+T*
+(unnecessarily when investigating a suspected device problem.) Tj
+T*
+() Tj
+T*
+(Report concerns) Tj
+T*
+(If an account or device may be affected, contact the appropriate school, workplace,) Tj
+T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 574 >>
+stream
+BT
+/F1 11 Tf
+54 738 Td
+14 TL
+/F1 16 Tf
+(service-provider, or device-support team using a known channel. Prompt reporting can) Tj
+T*
+/F1 9 Tf
+(help the responsible team advise on next steps. Do not include passwords or one-time) Tj
+T*
+(codes in a report.) Tj
+T*
+() Tj
+T*
+(PhishShield-specific reminder) Tj
+T*
+(PhishShield is an educational assistant, not a security scanner. It analyzes submitted) Tj
+T*
+(message or URL text without opening links and may be wrong. Treat its output as) Tj
+T*
+(advisory, and verify important decisions with a trusted source.) Tj
+T*
+() Tj
+T*
+ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000000350 00000 n 
+0000003280 00000 n 
+0000003406 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+4031
+%%EOF
